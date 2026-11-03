@@ -1,0 +1,23 @@
+{
+  "name": "박종환",
+  "name_en": "Jong-Hwan Park, Ph.D.",
+  "photo": "images/professor.jpg",
+  "affil": "동아대학교 스마트그린자원학과 · 대학원 응용생명과학과",
+  "major": "농업환경학",
+  "position": "조교수",
+  "position_note": "동아대학교 스마트그린자원학과",
+  "education": [
+    { "year": "2015", "title": "경상대학교 대학원 응용생명과학부 박사", "title_en": "Ph.D., Applied Life Science, Gyeongsang National University" },
+    { "year": "2011", "title": "경상대학교 대학원 응용생명과학부 석사", "title_en": "M.S., Applied Life Science, Gyeongsang National University" },
+    { "year": "2009", "title": "경상대학교 환경생명화학과 학사", "title_en": "B.S., Environmental and Biological Chemistry, Gyeongsang National University" }
+  ],
+  "career": [
+    { "period": "2021.09 – 현재", "title": "동아대학교 스마트그린자원학과 조교수", "note": "(前 생명자원산업학과)", "title_en": "" },
+    { "period": "2019.01 – 2021.08", "title": "경상대학교 농업생명과학연구원 학술연구교수", "note": "", "title_en": "" },
+    { "period": "2016.09 – 2018.12", "title": "루이지애나 주립대학교 박사 후 연구원", "note": "", "title_en": "Louisiana State University, Dept. of Plant, Environmental and Soil Sciences\n(Jim J. Wang 교수 연구팀)" },
+    { "period": "2013.08 – 2016.08", "title": "경남과학기술대학교 시간강사", "note": "", "title_en": "" }
+  ],
+  "awards": [
+    { "year": "2024", "title": "동아대학교 우수 강의 교수상" }
+  ]
+}

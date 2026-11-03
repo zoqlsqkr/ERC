@@ -11,18 +11,18 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html"><img class="brand-logo" src="images/donga-logo.png" alt="동아대학교"><span class="brand-text"><span class="brand-name"><b>환경자원순환연구실</b></span><span class="brand-dept">스마트그린자원학과 · 대학원 응용생명과학과</span></span></a>
+    <a class="brand" href="index.html"><img class="brand-logo" src="images/donga-logo.png" alt="동아대학교"><span class="brand-text"><span class="brand-name"><b>환경자원순환연구실</b></span><span class="brand-dept">동아대학교 스마트그린자원학과 · 대학원 응용생명과학과</span></span></a>
     <nav><ul>
-      <li><a class="active" href="about.html">교수 소개</a></li>
-      <li><a href="research.html">연구 분야</a></li>
-      <li><a href="achievements.html">연구 성과</a></li>
-      <li><a href="members.html">구성원</a></li>
-      <li><a href="news.html">연구실 소식</a></li>
+      <li><a class="active" href="about.html" data-t="nav.about">교수 소개</a></li>
+      <li><a href="research.html" data-t="nav.research">연구 분야</a></li>
+      <li><a href="achievements.html" data-t="nav.achievements">연구 성과</a></li>
+      <li><a href="members.html" data-t="nav.members">구성원</a></li>
+      <li><a href="news.html" data-t="nav.news">연구실 소식</a></li>
     </ul></nav>
   </div>
 </header>
 
-<div class="pagehead">
+<div class="pagehead" data-page="about">
   <div class="wrap">
     <span class="eyebrow">Professor</span>
     <h1>교수 소개</h1>
@@ -33,37 +33,7 @@
 <main>
 <section>
   <div class="wrap">
-    <div class="profile">
-      <div class="photo"><img src="images/professor.jpg" alt="박종환 교수"></div>
-      <div>
-        <h3>박종환<small>Jong-Hwan Park, Ph.D.</small></h3>
-        <p class="affil">동아대학교 스마트그린자원학과 · 대학원 응용생명과학과</p>
-        <div class="info">
-          <div class="item"><div class="label">전공</div>농업환경학</div>
-          <div class="item"><div class="label">직위</div>조교수 <span style="color:var(--muted);font-size:13px">· 동아대학교 스마트그린자원학과</span></div>
-          <div class="item full"><div class="label">학력</div>
-            <ul class="edu">
-              <li><b>2015</b><span>경상대학교 대학원 응용생명과학부 박사<small>Ph.D., Applied Life Science, Gyeongsang National University</small></span></li>
-              <li><b>2011</b><span>경상대학교 대학원 응용생명과학부 석사<small>M.S., Applied Life Science, Gyeongsang National University</small></span></li>
-              <li><b>2009</b><span>경상대학교 환경생명화학과 학사<small>B.S., Environmental and Biological Chemistry, Gyeongsang National University</small></span></li>
-            </ul>
-          </div>
-          <div class="item full"><div class="label">경력</div>
-            <ul class="edu career">
-              <li><b>2021.09 – 현재</b><span>동아대학교 스마트그린자원학과 조교수<em class="former">(前 생명자원산업학과)</em></span></li>
-              <li><b>2019.01 – 2021.08</b><span>경상대학교 농업생명과학연구원 학술연구교수</span></li>
-              <li><b>2016.09 – 2018.12</b><span>루이지애나 주립대학교 박사 후 연구원<small>Louisiana State University, Dept. of Plant, Environmental and Soil Sciences <br>(Jim J. Wang 교수 연구팀)</small></span></li>
-              <li><b>2013.08 – 2016.08</b><span>경남과학기술대학교 시간강사</span></li>
-            </ul>
-          </div>
-          <div class="item full"><div class="label">수상</div>
-            <ul class="edu">
-              <li><b>2024</b><span>동아대학교 우수 강의 교수상</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div class="profile" id="profile"></div>
   </div>
 </section>
 </main>
@@ -80,6 +50,7 @@
   </div>
 </footer>
 
-
+<script src="site-data.js"></script>
+<script src="about.js"></script>
 </body>
 </html>

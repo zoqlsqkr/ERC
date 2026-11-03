@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "about": "교수 소개",
+    "research": "연구 분야",
+    "achievements": "연구 성과",
+    "members": "구성원",
+    "news": "연구실 소식"
+  },
+  "home": {
+    "btn_research": "연구 분야 보기",
+    "btn_recruit": "모집 안내 보기",
+    "keywords_title": "Research Keywords",
+    "about_title": "연구실 소개",
+    "about_en": "About ERC",
+    "goal_eyebrow": "Research Goal",
+    "goal_title": "연구 목표",
+    "areas_title": "주요 연구 분야",
+    "news_title": "연구실 소식",
+    "news_en": "Lab News",
+    "news_more": "전체 보기 →",
+    "news_empty": "곧 연구실 사진이 올라옵니다.",
+    "recruit_title": "대학원생 · 학부연구생 모집",
+    "recruit_en": "Join Us",
+    "grad_en": "Graduate Students",
+    "grad_title": "대학원생",
+    "undergrad_en": "Undergraduate Researchers",
+    "undergrad_title": "학부연구생",
+    "apply_en": "How to Apply",
+    "apply_title": "지원 및 문의",
+    "email_label": "E-mail",
+    "lab_label": "실험실",
+    "prof_label": "교수연구실",
+    "email_btn": "이메일 보내기"
+  },
+  "professor": {
+    "major": "전공",
+    "position": "직위",
+    "education": "학력",
+    "career": "경력",
+    "awards": "수상"
+  },
+  "research": {
+    "goal_eyebrow": "Research Goal",
+    "goal_title": "연구 목표",
+    "contents_title": "주요 연구 내용",
+    "refs_title": "관련 성과"
+  },
+  "achievements": {
+    "tab_papers": "논문",
+    "tab_projects": "연구과제",
+    "tab_patents": "특허",
+    "papers_note": "※ 최신 논문은 목록 반영까지 시간이 소요될 수 있습니다.",
+    "source_label": "자료 출처:",
+    "source_text": "동아대학교 연구성과 분석",
+    "source_url": "https://dongalibraryscholar.netlify.app/listing_result?keyword=216230",
+    "first_author": "1저자",
+    "corr_author": "교신저자",
+    "papers_empty": "등록된 논문이 없습니다.",
+    "projects_period": "기간",
+    "projects_title": "과제명",
+    "projects_ongoing": "현재",
+    "projects_lead": "주관",
+    "patents_year": "출원",
+    "patents_title": "특허명"
+  },
+  "members": {
+    "phd_en": "Ph.D. Students",
+    "ms_en": "Master's Students",
+    "ug_en": "Undergraduate Researchers"
+  },
+  "news": {
+    "notice_title": "공지사항",
+    "notice_en": "Notice",
+    "notice_badge": "공지",
+    "notice_empty": "등록된 공지가 없습니다.",
+    "gallery_title": "연구실 사진",
+    "gallery_en": "Gallery",
+    "gallery_more": "더 보기",
+    "gallery_empty": "곧 연구실 사진이 올라옵니다."
+  },
+  "footer": {
+    "lab": "실험실",
+    "prof": "교수연구실",
+    "map": "지도",
+    "email": "E-mail",
+    "tel": "Tel"
+  }
+}

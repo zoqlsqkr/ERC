@@ -11,18 +11,18 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html"><img class="brand-logo" src="images/donga-logo.png" alt="동아대학교"><span class="brand-text"><span class="brand-name"><b>환경자원순환연구실</b></span><span class="brand-dept">스마트그린자원학과 · 대학원 응용생명과학과</span></span></a>
+    <a class="brand" href="index.html"><img class="brand-logo" src="images/donga-logo.png" alt="동아대학교"><span class="brand-text"><span class="brand-name"><b>환경자원순환연구실</b></span><span class="brand-dept">동아대학교 스마트그린자원학과 · 대학원 응용생명과학과</span></span></a>
     <nav><ul>
-      <li><a href="about.html">교수 소개</a></li>
-      <li><a href="research.html">연구 분야</a></li>
-      <li><a href="achievements.html">연구 성과</a></li>
-      <li><a href="members.html">구성원</a></li>
-      <li><a class="active" href="news.html">연구실 소식</a></li>
+      <li><a href="about.html" data-t="nav.about">교수 소개</a></li>
+      <li><a href="research.html" data-t="nav.research">연구 분야</a></li>
+      <li><a href="achievements.html" data-t="nav.achievements">연구 성과</a></li>
+      <li><a href="members.html" data-t="nav.members">구성원</a></li>
+      <li><a class="active" href="news.html" data-t="nav.news">연구실 소식</a></li>
     </ul></nav>
   </div>
 </header>
 
-<div class="pagehead">
+<div class="pagehead" data-page="news">
   <div class="wrap">
     <span class="eyebrow">Lab News</span>
     <h1>연구실 소식</h1>
@@ -33,16 +33,16 @@
 <main>
 <section class="news-notices">
   <div class="wrap">
-    <div class="sec-head"><h2>공지사항</h2><span class="en">Notice</span></div>
+    <div class="sec-head"><h2 data-t="news.notice_title">공지사항</h2><span class="en" data-t="news.notice_en">Notice</span></div>
     <div class="notice-list" id="notice-list"></div>
   </div>
 </section>
 
 <section class="news-gallery">
   <div class="wrap">
-    <div class="sec-head"><h2>연구실 사진</h2><span class="en">Gallery</span></div>
+    <div class="sec-head"><h2 data-t="news.gallery_title">연구실 사진</h2><span class="en" data-t="news.gallery_en">Gallery</span></div>
     <div class="gallery" id="gallery"></div>
-    <div class="gallery-more"><button type="button" class="btn ghost sm" id="gallery-more" hidden>더 보기</button></div>
+    <div class="gallery-more"><button type="button" class="btn ghost sm" id="gallery-more" hidden data-t="news.gallery_more">더 보기</button></div>
   </div>
 </section>
 </main>

@@ -11,18 +11,18 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html"><img class="brand-logo" src="images/donga-logo.png" alt="동아대학교"><span class="brand-text"><span class="brand-name"><b>환경자원순환연구실</b></span><span class="brand-dept">스마트그린자원학과 · 대학원 응용생명과학과</span></span></a>
+    <a class="brand" href="index.html"><img class="brand-logo" src="images/donga-logo.png" alt="동아대학교"><span class="brand-text"><span class="brand-name"><b>환경자원순환연구실</b></span><span class="brand-dept">동아대학교 스마트그린자원학과 · 대학원 응용생명과학과</span></span></a>
     <nav><ul>
-      <li><a href="about.html">교수 소개</a></li>
-      <li><a href="research.html">연구 분야</a></li>
-      <li><a class="active" href="achievements.html">연구 성과</a></li>
-      <li><a href="members.html">구성원</a></li>
-      <li><a href="news.html">연구실 소식</a></li>
+      <li><a href="about.html" data-t="nav.about">교수 소개</a></li>
+      <li><a href="research.html" data-t="nav.research">연구 분야</a></li>
+      <li><a class="active" href="achievements.html" data-t="nav.achievements">연구 성과</a></li>
+      <li><a href="members.html" data-t="nav.members">구성원</a></li>
+      <li><a href="news.html" data-t="nav.news">연구실 소식</a></li>
     </ul></nav>
   </div>
 </header>
 
-<div class="pagehead">
+<div class="pagehead" data-page="achievements">
   <div class="wrap">
     <span class="eyebrow">Achievements</span>
     <h1>연구 성과</h1>
@@ -34,26 +34,26 @@
 <section class="ach">
   <div class="wrap">
     <div class="tabs" role="tablist">
-      <button type="button" role="tab" class="tab" data-tab="papers">논문 <span id="n-papers"></span></button>
-      <button type="button" role="tab" class="tab" data-tab="projects">연구과제 <span id="n-projects"></span></button>
-      <button type="button" role="tab" class="tab" data-tab="patents">특허 <span id="n-patents"></span></button>
+      <button type="button" role="tab" class="tab" data-tab="papers"><span data-t="achievements.tab_papers">논문</span> <span id="n-papers"></span></button>
+      <button type="button" role="tab" class="tab" data-tab="projects"><span data-t="achievements.tab_projects">연구과제</span> <span id="n-projects"></span></button>
+      <button type="button" role="tab" class="tab" data-tab="patents"><span data-t="achievements.tab_patents">특허</span> <span id="n-patents"></span></button>
     </div>
 
     <div class="tabpanel" id="papers" role="tabpanel">
-      <p class="tab-note">※ 최신 논문은 목록 반영까지 시간이 소요될 수 있습니다.<br>자료 출처: <a href="https://dongalibraryscholar.netlify.app/listing_result?keyword=216230" target="_blank" rel="noopener">동아대학교 연구성과 분석</a></p>
+      <p class="tab-note"><span data-t="achievements.papers_note">※ 최신 논문은 목록 반영까지 시간이 소요될 수 있습니다.</span><br><span data-t="achievements.source_label">자료 출처:</span> <a id="source-link" href="https://dongalibraryscholar.netlify.app/listing_result?keyword=216230" target="_blank" rel="noopener" data-t="achievements.source_text">동아대학교 연구성과 분석</a><span class="role-legend"><span><span class="arole first">1</span><span data-t="achievements.first_author">1저자</span></span><span><span class="arole corr">교</span><span data-t="achievements.corr_author">교신저자</span></span></span></p>
       <div id="paper-list"></div>
     </div>
 
     <div class="tabpanel panel" id="projects" role="tabpanel" hidden>
         <table class="table">
-          <thead><tr><th>기간</th><th>과제명</th></tr></thead>
+          <thead><tr><th data-t="achievements.projects_period">기간</th><th data-t="achievements.projects_title">과제명</th></tr></thead>
           <tbody id="project-rows"></tbody>
         </table>
     </div>
 
     <div class="tabpanel panel" id="patents" role="tabpanel" hidden>
         <table class="table">
-          <thead><tr><th>출원</th><th>특허명</th></tr></thead>
+          <thead><tr><th data-t="achievements.patents_year">출원</th><th data-t="achievements.patents_title">특허명</th></tr></thead>
           <tbody id="patent-rows"></tbody>
         </table>
     </div>

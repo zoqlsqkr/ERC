@@ -4,7 +4,9 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nanum Gothic",system-ui,sans-serif;line-height:1.75;font-size:16px;min-width:1100px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nanum Gothic",system-ui,sans-serif;line-height:1.75;font-size:16px;min-width:1100px;word-break:keep-all;overflow-wrap:break-word}
+/* 마지막 줄에 한 단어만 남지 않도록 줄 길이를 고르게 */
+p,li,dd,figcaption{text-wrap:pretty}
 a{color:var(--accent)}
 .wrap{max-width:1360px;margin:0 auto;padding:0 48px}
 
@@ -20,9 +22,12 @@ header.nav .wrap{max-width:none;padding:0 48px;display:flex;align-items:center;j
 .brand b{font-family:"Nanum Gothic",sans-serif;font-size:22px;font-weight:800}
 .brand-dept{display:block;font-size:13.5px;color:var(--muted);margin-top:2px}
 nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
-nav a{color:var(--ink);text-decoration:none;font-size:15.5px;font-weight:500;padding:26px 0;border-bottom:2px solid transparent}
-nav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-nav a.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:700}
+nav a{position:relative;display:block;color:var(--ink);text-decoration:none;font-size:15.5px;font-weight:500;line-height:28px;padding:24px 0;transition:color .2s ease,-webkit-text-stroke-color .2s ease}
+/* 메뉴 hover: 글씨가 진해지고, 밑줄이 가운데서 양옆으로 펼쳐짐 */
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--accent);transform:scaleX(0);transform-origin:center;transition:transform .28s cubic-bezier(.2,.7,.2,1)}
+nav a:hover{color:var(--accent);-webkit-text-stroke:.45px currentColor}
+nav a:hover::after,nav a:focus-visible::after,nav a.active::after{transform:scaleX(1)}
+nav a.active{color:var(--accent);font-weight:700}
 
 /* Hero (home page) */
 .hero{background:linear-gradient(120deg,#ffffff 0%,#f2f3f4 55%,#e6e8e9 100%);padding:56px 0 72px;border-bottom:1px solid var(--line)}
@@ -31,7 +36,10 @@ nav a.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:7
 .hero h1{font-family:"Nanum Gothic",sans-serif;font-size:50px;line-height:1.3;margin:14px 0 22px;color:var(--ink)}
 .hero p{font-size:17.5px;color:var(--muted);margin:0;max-width:680px}
 .btns{display:flex;gap:12px;margin-top:32px}
-.btn{display:inline-block;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:500;font-size:15px}
+.btn{display:inline-block;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:500;font-size:15px;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+/* 버튼 hover: 살짝 떠오르며 그림자 */
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 6px 16px rgba(4,30,66,.18),0 2px 4px rgba(4,30,66,.08)}
+.btn:active{transform:translateY(0);box-shadow:0 2px 6px rgba(4,30,66,.14)}
 .btn.primary{background:var(--accent);color:#fff}
 .btn.primary:hover{background:var(--accent-dark)}
 .btn.ghost{border:1px solid var(--accent);color:var(--accent);background:#fff}
@@ -50,6 +58,9 @@ nav a.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:7
 
 /* Home overview quick-links */
 .ovgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.lab-areas-title{font-size:20px;margin:0 0 14px}
+.lab-areas{margin:0;padding-left:22px;font-size:17px;line-height:1.9}
+.lab-areas li::marker{color:var(--accent);font-weight:700}
 .ovcard{display:block;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;text-decoration:none;color:var(--ink);transition:box-shadow .2s,transform .2s}
 .ovcard:hover{box-shadow:0 14px 34px rgba(0,0,0,.08);transform:translateY(-2px)}
 .ovcard .en{color:var(--accent);font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
@@ -98,15 +109,17 @@ h2{font-family:"Nanum Gothic",sans-serif;font-size:34px;margin:0}
 .photo img{width:100%;height:100%;object-fit:cover}
 .profile h3{margin:0;font-size:30px}
 .profile h3 small{font-size:17px;color:var(--muted);font-weight:400;margin-left:8px}
+.pos-note{color:var(--muted);font-size:13px}
 .affil{color:var(--muted);margin:6px 0 32px;font-size:16px}
 .info{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .info .item{background:var(--bg-alt);border-radius:12px;padding:20px 24px}
 .info .label{font-size:16.5px;color:var(--accent);font-weight:800;letter-spacing:.04em;margin-bottom:10px}
 .info .item.full{grid-column:1/-1}
 .edu{list-style:none;margin:0;padding:0}
-.edu li{display:flex;gap:14px;margin-bottom:8px;line-height:1.5}
+.edu li{display:flex;align-items:baseline;gap:14px;margin-bottom:8px;line-height:1.5}
 .edu li:last-child{margin-bottom:0}
-.edu b{flex:0 0 40px;color:var(--accent)}
+/* 숫자는 한글보다 위로 떠 보여서, 첫 줄(한글)과 세로 중앙이 맞도록 살짝 내림 */
+.edu b{flex:0 0 40px;color:var(--accent);position:relative;top:.01em}
 .edu small{display:block;font-size:13px;color:var(--muted)}
 .career b{flex-basis:150px}
 .former{font-style:normal;font-size:14px;color:var(--muted)}
@@ -116,12 +129,12 @@ h2{font-family:"Nanum Gothic",sans-serif;font-size:34px;margin:0}
 .rgoal h2{font-size:28px;margin-top:6px}
 .rgoal p{margin:0;font-size:17px;color:var(--ink)}
 .rpanels{display:flex;flex-direction:column;gap:16px}
-.rpanel{background:var(--surface);border:1px solid var(--line);border-radius:16px;transition:box-shadow .2s,border-color .2s}
-.rpanel:hover{box-shadow:0 10px 28px rgba(0,0,0,.07)}
+.rpanel{background:var(--surface);border:1px solid var(--line);border-radius:16px;transition:box-shadow .2s ease,border-color .2s ease,transform .2s ease}
+.rpanel:not([open]):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(4,30,66,.14),0 3px 6px rgba(4,30,66,.06)}
 .rpanel[open]{border-color:var(--accent);box-shadow:0 14px 34px rgba(4,30,66,.10)}
 .rpanel summary{display:flex;align-items:flex-start;gap:24px;padding:28px 32px;cursor:pointer;list-style:none}
 .rpanel summary::-webkit-details-marker{display:none}
-.rpanel .num{flex:0 0 48px;display:inline-flex;width:48px;height:48px;border-radius:12px;background:var(--accent-soft);color:var(--accent);align-items:center;justify-content:center;font-weight:700}
+.rpanel .num{flex:0 0 48px;display:inline-block;box-sizing:border-box;width:48px;height:48px;padding-top:calc((48px - 1cap) / 2);border-radius:12px;background:var(--accent-soft);color:var(--accent);text-align:center;font-weight:800;font-size:20px;line-height:1;font-variant-numeric:tabular-nums;text-box:trim-both cap alphabetic}
 .rpanel[open] .num{background:var(--accent);color:#fff}
 .rhead{flex:1;display:block}
 .rhead h3{margin:0 0 2px;font-size:20px}
@@ -167,14 +180,26 @@ h2{font-family:"Nanum Gothic",sans-serif;font-size:34px;margin:0}
 .meta{color:var(--muted);font-size:14px;margin-top:5px}
 .meta .badge{margin-right:8px}
 .meta.authors b{color:var(--ink)}
+/* 1저자 · 교신저자 표시 */
+/* 이름 오른쪽 위에 위첨자처럼 붙음 */
+.arole{display:inline-block;box-sizing:border-box;min-width:14px;height:14px;padding:calc((14px - 1cap) / 2) 3px 0;margin-left:2px;border-radius:7px;text-align:center;font-size:9.5px;font-weight:700;line-height:1;vertical-align:.3em;text-box:trim-both cap alphabetic}
+.arole+.arole{margin-left:1px}
+.arole.first{background:var(--accent-soft);color:var(--accent)}
+.arole.corr{background:var(--accent);color:#fff}
+.role-legend{display:flex;gap:14px;align-items:center;margin-top:6px}
+.role-legend .arole{margin:0 4px 0 0;vertical-align:middle}
 .meta.journal{margin-top:2px}
 
 /* Achievements tabs */
 .tabs{display:flex;gap:8px;border-bottom:2px solid var(--line);margin-bottom:36px}
-.tab{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:14px 28px;font:inherit;font-size:18px;color:var(--muted);cursor:pointer}
-.tab span{display:inline-block;min-width:26px;margin-left:6px;padding:0 8px;border-radius:999px;background:var(--bg-alt);font-size:13px;color:var(--muted)}
-.tab:hover{color:var(--accent)}
-.tab.on{color:var(--accent);border-bottom-color:var(--accent);font-weight:800}
+.tab{position:relative;display:inline-flex;align-items:center;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:14px 28px;font:inherit;font-size:18px;line-height:1.4;color:var(--muted);cursor:pointer;transition:color .2s ease,-webkit-text-stroke-color .2s ease}
+/* 탭 hover: 상단 메뉴처럼 글씨가 진해지고 밑줄이 가운데서 펼쳐짐 */
+.tab::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;border-radius:2px;background:var(--accent);transform:scaleX(0);transform-origin:center;transition:transform .28s cubic-bezier(.2,.7,.2,1)}
+.tab:hover::after,.tab:focus-visible::after,.tab.on::after{transform:scaleX(1)}
+.tab span{display:inline-block;box-sizing:border-box;min-width:26px;height:22px;margin-left:8px;padding:calc((22px - 1cap) / 2) 8px 0;text-align:center;border-radius:999px;background:var(--bg-alt);font-size:13px;line-height:1;font-variant-numeric:tabular-nums;color:var(--muted);text-box:trim-both cap alphabetic;transition:background-color .2s ease,color .2s ease}
+.tab:hover{color:var(--accent);-webkit-text-stroke:.45px currentColor}
+.tab:hover span{-webkit-text-stroke:0}
+.tab.on{color:var(--accent);font-weight:800;-webkit-text-stroke:0}
 .tab.on span{background:var(--accent);color:#fff}
 .tab-note{margin:0 0 28px;font-size:14px;color:var(--muted)}
 

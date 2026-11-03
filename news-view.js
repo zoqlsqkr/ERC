@@ -3,13 +3,15 @@
   var PER_PAGE = 12, DIR = 'images/news/';
   var D = window.SiteData, esc = D.esc, byDate = D.byDateDesc;
   var $ = function(id){ return document.getElementById(id); };
+  var L = {}, t = function(k, f){ return esc(D.t(L, 'news.' + k, f)); };   // 화면 문구 (data/labels.json)
+  var withLabels = function(name){ return Promise.all([D.load(name), D.labels]).then(function(r){ L = r[1]; return r[0] || []; }); };
 
-  // 공지사항: 제목을 누르면 펼쳐짐, 가장 최근 공지는 처음부터 펼쳐둠
-  D.load('notices').then(function(list){
+  // 공지사항: 모두 닫힌 상태로 시작, 제목을 누르면 펼쳐짐
+  withLabels('notices').then(function(list){
     var notices = list.slice().sort(byDate);
-    $('notice-list').innerHTML = notices.length ? notices.map(function(n, i){
-      return '<details class="notice-item"'+(i === 0 ? ' open' : '')+'><summary><span class="badge">공지</span><b>'+esc(n.title)+'</b><span class="date">'+esc(n.date)+'</span></summary><div class="notice-body">'+esc(n.body)+'</div></details>';
-    }).join('') : '<p class="empty-note">등록된 공지가 없습니다.</p>';
+    $('notice-list').innerHTML = notices.length ? notices.map(function(n){
+      return '<details class="notice-item"><summary><span class="badge">'+t('notice_badge', '공지')+'</span><b>'+esc(n.title)+'</b><span class="date">'+esc(n.date)+'</span></summary><div class="notice-body">'+esc(n.body)+'</div></details>';
+    }).join('') : '<p class="empty-note">'+t('notice_empty', '등록된 공지가 없습니다.')+'</p>';
   });
 
   // 사진 갤러리
@@ -26,10 +28,10 @@
     shown = Math.min(photos.length, shown + PER_PAGE);
     $('gallery-more').hidden = shown >= photos.length;
   }
-  D.load('photos').then(function(list){
+  withLabels('photos').then(function(list){
     photos = list.filter(function(p){ return p.images && p.images.length; }).sort(byDate);
     if (photos.length) renderMore();
-    else $('gallery').outerHTML = '<p class="empty-note">곧 연구실 사진이 올라옵니다.</p>';
+    else $('gallery').outerHTML = '<p class="empty-note">'+t('gallery_empty', '곧 연구실 사진이 올라옵니다.')+'</p>';
   });
   $('gallery-more').addEventListener('click', renderMore);
 

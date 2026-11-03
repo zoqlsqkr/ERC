@@ -1,0 +1,80 @@
+{
+  "goal": "농산업 활동으로 발생하는 환경문제를 예측·평가하고 친환경 관리기술을 개발합니다. 또한 농산업에서 배출되는 다양한 폐자원을 활용해 고기능성 업사이클링 소재를 개발합니다.",
+  "areas": [
+    {
+      "title": "유기성 폐자원 활용 고기능성 바이오차 개발 및 실용화",
+      "title_en": "High-functional biochar from organic waste resources",
+      "summary": "농업부산물·축산분뇨·음식물 등 유기성 폐자원을 고기능성 탄소소재(바이오차)로 전환하고 실제 현장에 적용합니다.",
+      "photos": [],
+      "contents": [
+        "원료(왕겨, 우분, 낙엽, 리그닌, 음식폐기물, 가축사체 잔재물 등)와 열분해 온도에 따른 바이오차 물리·화학적 특성 규명",
+        "알칼리 처리, 금속(Fe/Mn, Zn) 복합화 등 기능 강화 바이오차 제조",
+        "펠릿·비드 형태의 성형 바이오차 개발로 현장 적용성 향상",
+        "음식폐기물 바이오차의 염분 제거 등 농업적 활용을 위한 후처리 기술"
+      ],
+      "refs": [
+        { "type": "특허", "text": "바이오차, 피트모스, 미생물을 활용한 축사깔짚의 제조 방법 (2021)" },
+        { "type": "특허", "text": "오일을 담지한 바이오차 함유 화장료 조성물 및 제조방법 (2020)" },
+        { "type": "논문", "text": "Pyrolysis temperature affects dissolved phosphorus and carbon levels in alkali-enhanced biochar" },
+        { "type": "논문", "text": "Production of pelleted biochar and its application as an amendment in paddy condition" }
+      ]
+    },
+    {
+      "title": "바이오차의 환경 위해성 평가 및 안전 관리",
+      "title_en": "Ecotoxicity and soil–biochar interaction–driven hazard assessment",
+      "summary": "원료·열분해 조건과 토양 특성에 따라 달라지는 바이오차의 생태독성을 평가하고, 안전한 활용 기준을 제시합니다.",
+      "photos": [
+        { "image": "images/pub-hazadv2025.jpg", "caption": "우분·왕겨 바이오차의 토양별 생태독성 평가", "fit": true }
+      ],
+      "contents": [
+        "원료와 열분해 온도가 pH, 염류, PAHs 등 유해 유기물, 표면 특성에 미치는 영향 분석",
+        "수계·식물 생물검정을 이용한 바이오차 생태독성 평가",
+        "토양 물성에 따라 같은 바이오차라도 독성 등급이 달라지는 현상 규명 및 위해성 재분류",
+        "바이오차–토양 조합별 제초제 분해·독성 변화 평가로 관리 목표에 맞는 조합 제시"
+      ],
+      "refs": [
+        { "type": "논문", "text": "Toxicological fate of biochar according to feedstock and pyrolysis temperature" },
+        { "type": "논문", "text": "Ecotoxicity of two contrasting soils with biochar derived from cattle manure and rice husk" },
+        { "type": "논문", "text": "Compound-specific effects of biochar on herbicide dissipation and ecotoxicity in contrasting soils" }
+      ]
+    },
+    {
+      "title": "기후변화 대응 탄소-네가티브 친환경 농업기술",
+      "title_en": "Climate-smart, carbon-negative agro-environmental technology",
+      "summary": "바이오차를 활용해 농경지 탄소를 격리하고 온실가스·암모니아 배출을 줄이면서 작물 생산성을 높입니다.",
+      "photos": [],
+      "contents": [
+        "스마트팜 내 CO₂를 포획·재순환하는 탄소-네가티브형 기능성 바이오차 개발",
+        "바이오차 과량 투입을 통한 탄소 격리와 작물(무, 상추 등) 생산성 동시 향상",
+        "논토양 메탄 등 온실가스 배출 저감 및 벼 생산성 평가",
+        "질소 안정제·피복작물·미생물제제를 이용한 질소 손실 및 암모니아 배출 저감",
+        "가뭄 등 기후 스트레스 조건에서 바이오차의 토양 개선 효과 평가"
+      ],
+      "refs": [
+        { "type": "과제", "text": "탄소-네가티브형 biochar 제조 및 활용기술 개발 (2022–2025)" },
+        { "type": "논문", "text": "Three years of biochar and straw application could reduce greenhouse gas and improve rice productivity" },
+        { "type": "논문", "text": "Simultaneous enhancement of carbon sequestration and crop productivity through excessive biochar application" },
+        { "type": "논문", "text": "Biochar improves soil properties and corn productivity under drought conditions in South Korea" }
+      ]
+    },
+    {
+      "title": "농산업 폐자원 업사이클링 및 오염물질 제거",
+      "title_en": "Upcycled materials for pollutant removal",
+      "summary": "농산업에서 배출되는 자원을 흡착제·촉매로 업사이클링하여 중금속, 인산염, 난분해성 유기오염물질을 처리합니다.",
+      "photos": [],
+      "contents": [
+        "바이오차 기반 불균일 펜톤 산화 촉매 및 과황산염 활성화를 이용한 난분해성 유기오염물질(염료 등) 분해",
+        "바이오차·밀웜 분변토 등을 이용한 Cd, Pb, As 등 중금속 흡착 특성과 기작 규명",
+        "달걀껍질 등 부산물을 이용한 고농도 인산염 제거",
+        "왕겨의 실리카 추출과 잔재 활용을 통한 제로 웨이스트 공정 개발",
+        "석유계 탄화수소 오염 토양·수계 정화를 위한 바이오차 소재 평가"
+      ],
+      "refs": [
+        { "type": "과제", "text": "Biochar 기반 heterogeneous Fenton 산화 촉매제 개발 및 난분해성 유기오염물질 제거 효율성 평가 (2019–2022, 주관)" },
+        { "type": "논문", "text": "A novel sugarcane residue-derived bimetallic Fe/Mn-biochar composite for activation of peroxymonosulfate" },
+        { "type": "논문", "text": "Zero waste realization method of rice husk: Silica extraction and methylene blue adsorption" },
+        { "type": "논문", "text": "Adsorption characteristics and mechanism of Cd by mealworm frass" }
+      ]
+    }
+  ]
+}

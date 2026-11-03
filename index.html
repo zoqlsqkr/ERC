@@ -11,13 +11,13 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html"><img class="brand-logo" src="images/donga-logo.png" alt="동아대학교"><span class="brand-text"><span class="brand-name"><b>환경자원순환연구실</b></span><span class="brand-dept">스마트그린자원학과 · 대학원 응용생명과학과</span></span></a>
+    <a class="brand" href="index.html"><img class="brand-logo" src="images/donga-logo.png" alt="동아대학교"><span class="brand-text"><span class="brand-name"><b>환경자원순환연구실</b></span><span class="brand-dept">동아대학교 스마트그린자원학과 · 대학원 응용생명과학과</span></span></a>
     <nav><ul>
-      <li><a href="about.html">교수 소개</a></li>
-      <li><a href="research.html">연구 분야</a></li>
-      <li><a href="achievements.html">연구 성과</a></li>
-      <li><a href="members.html">구성원</a></li>
-      <li><a href="news.html">연구실 소식</a></li>
+      <li><a href="about.html" data-t="nav.about">교수 소개</a></li>
+      <li><a href="research.html" data-t="nav.research">연구 분야</a></li>
+      <li><a href="achievements.html" data-t="nav.achievements">연구 성과</a></li>
+      <li><a href="members.html" data-t="nav.members">구성원</a></li>
+      <li><a href="news.html" data-t="nav.news">연구실 소식</a></li>
     </ul></nav>
   </div>
 </header>
@@ -25,26 +25,18 @@
 <div class="hero">
   <div class="wrap">
     <div>
-      <div class="eyebrow">Dong-A University · Environmental Resource Circulation LAB</div>
-      <h1>폐자원의 가치를 높이고<br>농업과 환경의 순환을 잇다</h1>
-      <p>환경자원순환연구실은 농산업의 환경영향을 예측·평가하고,<br>지속가능한 농업을 위한 친환경 관리기술을 개발합니다.<br>또한 농산업에서 발생하는 폐자원을 활용하여<br>고기능성 업사이클링 소재를 개발하고, 자원순환의 가치를 높입니다.</p>
+      <div class="eyebrow" id="hero-eyebrow"></div>
+      <h1 id="hero-title"></h1>
+      <p id="hero-lead"></p>
       <div class="btns">
-        <a class="btn primary" href="research.html">연구 분야 보기</a>
-        <a class="btn ghost" href="#recruit">모집 안내 보기</a>
+        <a class="btn primary" href="research.html" data-t="home.btn_research">연구 분야 보기</a>
+        <a class="btn ghost" href="#recruit" data-t="home.btn_recruit">모집 안내 보기</a>
       </div>
     </div>
     <div class="keyword-box">
-      <h3>Research Keywords</h3>
-      <div class="tags">
-        <span class="tag">Biochar</span><span class="tag">Pyrolysis</span><span class="tag">Ecotoxicity</span>
-        <span class="tag">Soil–biochar interaction</span><span class="tag">탄소네가티브</span>
-        <span class="tag">스마트팜</span><span class="tag">온실가스 저감</span><span class="tag">PAHs</span>
-      </div>
-      <div class="stats">
-        <div><b>4</b><span>대표 연구 분야</span></div>
-        <div><b>5</b><span>정부 연구과제</span></div>
-        <div><b>3</b><span>등록 특허</span></div>
-      </div>
+      <h3 data-t="home.keywords_title">Research Keywords</h3>
+      <div class="tags" id="hero-keywords"></div>
+      <div class="stats" id="hero-stats"></div>
     </div>
   </div>
 </div>
@@ -52,86 +44,44 @@
 <main>
 <section>
   <div class="wrap">
-    <div class="sec-head"><h2>연구실 소개</h2><span class="en">About ERC</span></div>
-    <div class="ovgrid">
-      <a class="ovcard" href="about.html">
-        <span class="en">Professor</span>
-        <h3>교수 소개</h3>
-        <p>박종환 교수의 전공, 경력, 수상 이력을 소개합니다.</p>
-        <span class="more">자세히 보기 →</span>
-      </a>
-      <a class="ovcard" href="research.html">
-        <span class="en">Research Areas</span>
-        <h3>연구 분야</h3>
-        <p>바이오차 생태독성·탄소순환 등 4가지 핵심 연구 주제를 소개합니다.</p>
-        <span class="more">자세히 보기 →</span>
-      </a>
-      <a class="ovcard" href="achievements.html#papers">
-        <span class="en">Publications</span>
-        <h3>주요 논문</h3>
-        <p>최근 발표한 국내외 학술 논문 목록입니다.</p>
-        <span class="more">자세히 보기 →</span>
-      </a>
-      <a class="ovcard" href="achievements.html#projects">
-        <span class="en">Projects &amp; Patents</span>
-        <h3>연구과제 · 특허</h3>
-        <p>수행 중인 정부 연구과제와 등록 특허를 확인하세요.</p>
-        <span class="more">자세히 보기 →</span>
-      </a>
-      <a class="ovcard" href="members.html">
-        <span class="en">Members</span>
-        <h3>구성원</h3>
-        <p>연구실 소속 박사·석사과정생 및 학부연구생을 소개합니다.</p>
-        <span class="more">자세히 보기 →</span>
-      </a>
-      <a class="ovcard" href="news.html">
-        <span class="en">Lab News</span>
-        <h3>연구실 소식</h3>
-        <p>공지사항과 연구실 생활을 사진으로 만나보세요.</p>
-        <span class="more">자세히 보기 →</span>
-      </a>
+    <div class="sec-head"><h2 data-t="home.about_title">연구실 소개</h2><span class="en" data-t="home.about_en">About ERC</span></div>
+    <div class="rgoal">
+      <div>
+        <span class="eyebrow" data-t="home.goal_eyebrow">Research Goal</span>
+        <h2 data-t="home.goal_title">연구 목표</h2>
+      </div>
+      <p id="about-goal"></p>
     </div>
+    <h3 class="lab-areas-title" data-t="home.areas_title">주요 연구 분야</h3>
+    <ol class="lab-areas" id="about-areas"></ol>
   </div>
 </section>
 
 <section class="alt home-news">
   <div class="wrap">
-    <div class="sec-head"><h2>연구실 소식</h2><span class="en">Lab News</span><a class="sec-more" href="news.html">전체 보기 →</a></div>
+    <div class="sec-head"><h2 data-t="home.news_title">연구실 소식</h2><span class="en" data-t="home.news_en">Lab News</span><a class="sec-more" href="news.html" data-t="home.news_more">전체 보기 →</a></div>
     <div class="hn-cards" id="home-photos"></div>
   </div>
 </section>
 
 <section class="recruit" id="recruit">
   <div class="wrap">
-    <div class="sec-head"><h2>대학원생 · 학부연구생 모집</h2><span class="en">Join Us</span></div>
-    <p class="recruit-lead">바이오차, 탄소순환, 농업환경 분야 연구에 관심 있는 학생을 기다립니다.</p>
+    <div class="sec-head"><h2 data-t="home.recruit_title">대학원생 · 학부연구생 모집</h2><span class="en" data-t="home.recruit_en">Join Us</span></div>
+    <p class="recruit-lead" id="recruit-lead"></p>
     <div class="recruit-grid">
       <div class="recruit-card">
-        <span class="en">Graduate Students</span>
-        <h3>대학원생</h3>
-        <ul>
-          <li>모집 과정: 석사과정 · 박사과정</li>
-          <li>소속: 동아대학교 대학원 응용생명과학과</li>
-          <li>바이오차 개발, 환경 위해성 평가, 탄소-네가티브 농업기술 등 연구실 연구 주제에 참여합니다.</li>
-        </ul>
+        <span class="en" data-t="home.grad_en">Graduate Students</span>
+        <h3 data-t="home.grad_title">대학원생</h3>
+        <ul id="recruit-grad"></ul>
       </div>
       <div class="recruit-card">
-        <span class="en">Undergraduate Researchers</span>
-        <h3>학부연구생</h3>
-        <ul>
-          <li>모집 대상: 스마트그린자원학과 및 관련 전공 학부생</li>
-          <li>실험·분석 실무와 연구 과정을 직접 경험할 수 있습니다.</li>
-          <li>대학원 진학을 고민하는 학생도 환영합니다.</li>
-        </ul>
+        <span class="en" data-t="home.undergrad_en">Undergraduate Researchers</span>
+        <h3 data-t="home.undergrad_title">학부연구생</h3>
+        <ul id="recruit-undergrad"></ul>
       </div>
-      <div class="recruit-card contact">
-        <span class="en">How to Apply</span>
-        <h3>지원 및 문의</h3>
-        <p>간단한 자기소개와 관심 분야를 이메일로 보내주세요.</p>
-        <p class="rc-line"><span>E-mail</span><a href="mailto:zoqlsqkr@dau.ac.kr">zoqlsqkr@dau.ac.kr</a></p>
-        <p class="rc-line"><span>실험실</span><a href="tel:0512006179">051-200-6179</a></p>
-        <p class="rc-line"><span>교수연구실</span>S09-0321</p>
-        <a class="btn primary sm" href="mailto:zoqlsqkr@dau.ac.kr?subject=%5B%EC%A7%80%EC%9B%90%20%EB%AC%B8%EC%9D%98%5D">이메일 보내기</a>
+      <div class="recruit-card contact" id="recruit-contact">
+        <span class="en" data-t="home.apply_en">How to Apply</span>
+        <h3 data-t="home.apply_title">지원 및 문의</h3>
       </div>
     </div>
   </div>
@@ -152,11 +102,12 @@
 
 
 <script src="site-data.js"></script>
+<script src="home.js"></script>
 <script>
 // 홈 화면: 최근 사진 소식 4개를 카드뉴스로 (data/photos.json)
 (function(){
   var D = window.SiteData, esc = D.esc;
-  D.load('photos').then(function(list){
+  Promise.all([D.load('photos'), D.labels]).then(function(res){ var list = res[0] || [], L = res[1];
     var photos = list.filter(function(p){ return p.images && p.images.length; }).sort(D.byDateDesc).slice(0, 4);
     document.getElementById('home-photos').innerHTML = photos.length
       ? photos.map(function(p){
@@ -164,7 +115,7 @@
             + '<span class="hn-body"><span class="hn-date">'+esc(p.date)+'</span><b>'+esc(p.title)+'</b>'
             + (p.caption ? '<span class="hn-cap">'+esc(p.caption)+'</span>' : '')+'</span></a>';
         }).join('')
-      : '<p class="hn-empty">곧 연구실 사진이 올라옵니다.</p>';
+      : '<p class="hn-empty">'+esc(D.t(L, 'home.news_empty', '곧 연구실 사진이 올라옵니다.'))+'</p>';
   });
 })();
 </script>

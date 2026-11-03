@@ -22,7 +22,7 @@
       + '<div class="member-body">'+intro+right+'</div></div>';
   }
 
-  D.load('members').then(function(list){
+  D.load('members').then(function(list){ list = list || [];
     // 정해진 과정 순서대로, 그 외 과정(예: 졸업생)은 뒤에 이어서
     var names = GROUPS.map(function(g){ return g.name; });
     list.forEach(function(m){ if (m.group && names.indexOf(m.group) < 0) { names.push(m.group); GROUPS.push({ name: m.group, en: '' }); } });

@@ -7,6 +7,9 @@
 1. https://app.pagescms.org 에 접속해 깃허브 계정으로 로그인합니다.
 2. `zoqlsqkr/ERC` 저장소를 선택합니다.
 3. 왼쪽 메뉴에서 수정할 항목을 고릅니다.
+   - 공통 · 연구실 정보와 페이지 제목 (상단 연구실 이름, 하단 연락처, 각 페이지 맨 위 제목)
+   - 공통 · 메뉴와 화면 문구 (메뉴 이름, 소제목, 버튼, 표 머리글)
+   - 홈 화면 / 교수 소개 / 연구 분야
    - 연구실 소식 · 공지사항 / 사진
    - 연구 성과 · 논문 / 연구과제 / 특허
    - 구성원
@@ -17,10 +20,10 @@
 
 | 파일 | 내용 |
 |---|---|
-| `data/*.json` | 공지, 사진, 논문, 과제, 특허, 구성원 데이터 (Pages CMS가 수정) |
+| `data/*.json` | 사이트의 모든 글 — 공통 정보(site), 화면 문구(labels), 홈(home), 교수 소개(professor), 연구 분야(research), 공지, 사진, 논문, 과제, 특허, 구성원 (Pages CMS가 수정) |
 | `.pages.yml` | Pages CMS 입력 화면 설정 |
 | `*.html`, `styles.css` | 페이지 구조와 디자인 |
-| `site-data.js`, `achievements.js`, `members.js`, `news-view.js` | 데이터를 읽어 화면에 그리는 스크립트 |
+| `site-data.js`, `home.js`, `about.js`, `research.js`, `achievements.js`, `members.js`, `news-view.js` | 데이터를 읽어 화면에 그리는 스크립트 |
 | `images/` | 이미지 (`news/` 소식 사진, `members/` 구성원 사진, `research/` 연구 분야 사진) |
 
 ## 내 컴퓨터에서 미리보기
