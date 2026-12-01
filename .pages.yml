@@ -468,3 +468,24 @@ content:
         label: 수상·업적
         type: string
         list: true
+      - name: papers
+        label: 논문 (오른쪽 성과 칸에 SCI / KCI 로 나뉘어 표시)
+        type: object
+        list: true
+        fields:
+          - name: index
+            label: 구분
+            type: select
+            options:
+              values: [SCI, KCI]
+          - { name: year, label: 연도, type: number }
+          - { name: title, label: 논문 제목, type: string }
+          - { name: journal, label: 학술지, type: string }
+          - name: role
+            label: 역할 표시
+            description: "예: 1저자 (비워두면 표시 안 함)"
+            type: string
+          - name: doi
+            label: DOI
+            description: "https://doi.org/ 는 빼고 입력"
+            type: string

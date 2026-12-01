@@ -6,7 +6,7 @@
   var L = {}, t = function(k, f){ return esc(D.t(L, 'achievements.' + k, f)); };   // 화면 문구 (data/labels.json)
   var withLabels = function(name){ return Promise.all([D.load(name), D.labels]).then(function(r){ L = r[1]; return r[0] || []; }); };
 
-  D.labels.then(function(l){ var a = source-link, u = D.t(l, 'achievements.source_url'); if (a && u) a.href = u; });
+  D.labels.then(function(l){ var a = $('source-link'), u = D.t(l, 'achievements.source_url'); if (a && u) a.href = u; });
 
   withLabels('papers').then(function(papers){
     $('n-papers').textContent = papers.length;

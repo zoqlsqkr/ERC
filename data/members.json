@@ -7,7 +7,35 @@
     "dept": "동아대학교 응용생명과학과",
     "dept_en": "Dept. of Applied Bioscience, Dong-A University",
     "research": "바이오차 적용 농경지의 탄소 추적·예측 연구",
-    "achievements": ["2024·2025 이공계 박사과정생 국가연구장려금 선정"]
+    "achievements": [
+      "2024·2025 이공계 박사과정생 국가연구장려금 선정"
+    ],
+    "papers": [
+      {
+        "index": "SCI",
+        "year": 2026,
+        "title": "Compound-specific effects of biochar on herbicide dissipation and ecotoxicity in contrasting soils",
+        "journal": "Environmental Technology & Innovation",
+        "role": "1저자",
+        "doi": "10.1016/j.eti.2026.105023"
+      },
+      {
+        "index": "SCI",
+        "year": 2026,
+        "title": "Carbon-enhanced biochar derived from silica-extracted rice husk for heavy metal adsorption: Characteristics and mechanisms",
+        "journal": "Environmental Technology & Innovation",
+        "role": "1저자",
+        "doi": "10.1016/j.eti.2026.105338"
+      },
+      {
+        "index": "SCI",
+        "year": 2024,
+        "title": "Conversion of acidified lignin containing sulfur discharged from a biorefinery process into neutralized biochar: Characterization and metal adsorption",
+        "journal": "Science of the Total Environment",
+        "role": "1저자",
+        "doi": "10.1016/j.scitotenv.2024.176438"
+      }
+    ]
   },
   {
     "group": "박사과정",
@@ -17,7 +45,25 @@
     "dept": "동아대학교 응용생명과학과",
     "dept_en": "Dept. of Applied Bioscience, Dong-A University",
     "research": "",
-    "achievements": []
+    "achievements": [],
+    "papers": [
+      {
+        "index": "SCI",
+        "year": 2026,
+        "title": "Carbon-enhanced biochar derived from silica-extracted rice husk for heavy metal adsorption: Characteristics and mechanisms",
+        "journal": "Environmental Technology & Innovation",
+        "role": "1저자",
+        "doi": "10.1016/j.eti.2026.105338"
+      },
+      {
+        "index": "SCI",
+        "year": 2025,
+        "title": "Zero waste realization method of rice husk: Silica extraction and methylene blue adsorption",
+        "journal": "Sustainable Chemistry and Pharmacy",
+        "role": "1저자",
+        "doi": "10.1016/j.scp.2025.102211"
+      }
+    ]
   },
   {
     "group": "석사과정",
